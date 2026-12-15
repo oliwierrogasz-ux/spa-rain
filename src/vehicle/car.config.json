@@ -1,0 +1,7 @@
+{
+  "model": "/models/f1car.glb",
+  "targetLengthMeters": 5.6,
+  "yawOffsetDeg": 0,
+  "wheelNamePattern": "wheel|tyre|tire|rim",
+  "envMapIntensity": 1.3
+}
